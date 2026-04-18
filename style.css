@@ -60,7 +60,8 @@ body{
 /* BACK */
 .flip-card-back {
   transform: rotateY(180deg);
-  background: rgba(255,255,255,0.1);
+  background: #111;
   backdrop-filter: blur(10px);
   color: #fff;
 }
+
